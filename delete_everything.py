@@ -15,3 +15,5 @@ if target_dir.exists() and target_dir.is_dir():
     print(f"All files and directories in {target_dir} have been deleted.")
 else:
     print(f"The directory {target_dir} does not exist or is not a directory.")
+
+# This program deletes everything inside a user specified path

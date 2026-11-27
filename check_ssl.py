@@ -43,3 +43,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# This program checks the SSL certificate expiration dates for a list of domains and sends alerts if they are expired or about to expire.

@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 def send_alert(domain: str, message: str):
     print(f"ALERT: {domain}: {message}")
 
-DOMAINS = ["google.com", "github.com", "://badssl.com"]
+DOMAINS = ["google.com", "github.com", "expired.badssl.com"]
 WARNING_DAYS = 30
 TIMEOUT = 5
 
